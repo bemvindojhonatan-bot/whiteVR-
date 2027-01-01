@@ -1,23 +1,23 @@
 # WhiteVR — Downloads
 
-Arquivos oficiais de distribuição do WhiteVR.
+Arquivos de distribuição do WhiteVR.
 
-## 1. Pacote completo do projeto
+## Ordem dos downloads
 
-**Arquivo previsto:** `WhiteVR-Full-Package.zip`
+1. **WhiteVR-Full-Package.zip** — pacote completo do código-fonte.
+2. **WhiteVR-debug.apk** — APK de teste para instalar no Android.
 
-Inclui o código-fonte e os arquivos necessários para abrir e desenvolver o projeto. Será publicado aqui quando o pacote for montado e conferido.
+## Como obter a primeira compilação
 
-## 2. Aplicativo Android
+O GitHub Actions compila o APK e monta o ZIP automaticamente quando há alterações relevantes na branch `main`.
 
-**Arquivo previsto:** `WhiteVR.apk`
-
-O APK será publicado aqui somente depois de uma compilação bem-sucedida e de verificações básicas de instalação e funcionamento.
+1. Abra a aba **Actions** do repositório.
+2. Entre na execução **WhiteVR Android build** mais recente.
+3. Aguarde o estado **Success**.
+4. Na seção **Artifacts**, baixe `WhiteVR-0.1.0-preview`. O ZIP do artefato contém os dois arquivos.
 
 ## Estado atual
 
-- [ ] ZIP completo gerado e conferido
-- [ ] APK compilado
-- [ ] APK instalado e testado em dispositivo Android
+A compilação ainda precisa terminar com sucesso. Os arquivos só devem ser considerados disponíveis depois de aparecerem em **Artifacts**. O APK desta etapa é uma versão de depuração, não uma versão final de distribuição.
 
-**Importante:** ainda não há arquivos ZIP ou APK disponíveis nesta pasta. Não baixe arquivos com esses nomes até que sejam publicados como versões reais.
+<Link não é necessário neste arquivo: abra https://github.com/bemvindojhonatan-bot/whiteVR-/actions para acompanhar a compilação.
